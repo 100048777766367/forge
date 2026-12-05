@@ -2,16 +2,16 @@
     "contract": "bodhi.contract.v1",
     "identity": "100048777766367/forge",
     "role": "DECENTRALIZED_COMPUTE_FOUNDRY",
-    "epoch": 143,
-    "timestamp": 1796416972,
+    "epoch": 144,
+    "timestamp": 1796456066,
     "hardware": {
         "cpu_cores": 4,
         "os": "Linux",
         "architecture": "x86_64",
-        "estimated_mflops": 9.16,
+        "estimated_mflops": 12.12,
         "concurrency_limit": 8
     },
     "flops_delivered": 16000,
-    "proof_of_compute_cid": "7ab71a5f5a39fa463a6030bf545b048b2e0443db113fd6b90cfa8ba98927a2c1",
+    "proof_of_compute_cid": "cb9b0946e4049ac1c5eb20a6911fe6f079d4b0a4bdae0a0828644399c2496193",
     "status": "ready_for_depin_compute_settlement"
 }
