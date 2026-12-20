@@ -1,6 +1,6 @@
 {
-    "total_flops_mined": 2784000,
+    "total_flops_mined": 2800000,
     "client_allocations": {
-        "100048777766367/vault": 2784000
+        "100048777766367/vault": 2800000
     }
 }
