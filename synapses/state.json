@@ -1,7 +1,7 @@
 {
-    "generation_epoch": 197,
-    "last_t": 1798328233,
+    "generation_epoch": 198,
+    "last_t": 1798349601,
     "flops_delivered": 16000,
-    "proof_cid": "723aacf1bfaa620e38fdda59cdc1fca3dc1a5e5db3f1592764929ca129aba15f",
+    "proof_cid": "d749f5f376cd48971da71f52679e3b5c448813c58b355932ee79b68c1a91773a",
     "status": "compute_dispatched"
 }
